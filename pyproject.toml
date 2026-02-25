@@ -1,0 +1,25 @@
+[project]
+name = "Transformer-PreTrained"
+version = "0.1.0"
+description = "Audio codec inference with DAC"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "black>=26.1.0",
+    "descript-audio-codec>=1.0.0",
+    "ipykernel>=7.2.0",
+    "ipython>=9.10.0",
+    "librosa>=0.11.0",
+    "matplotlib>=3.10.8",
+    "numpy>=2.3.5",
+    "pandas>=3.0.0",
+    "pesq>=0.0.4",
+    "pyaudio",
+    "pystoi>=0.4.1",
+    "scikit-learn>=1.8.0",
+    "sounddevice>=0.5.5",
+    "soundfile>=0.13.1",
+    "tensorboardx>=2.6",
+    "torch>=2.10.0",
+    "torchaudio>=2.10.0",
+]
